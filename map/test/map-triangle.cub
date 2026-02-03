@@ -1,0 +1,25 @@
+
+NO /home/nadeluge/Documents/Cercle_4/cub3d/includes/texture/colonne.xpm
+
+SO /home/nadeluge/Documents/Cercle_4/cub3d/includes/texture/knight.xpm
+
+WE /home/nadeluge/Documents/Cercle_4/cub3d/includes/texture/windoz.xpm
+
+EA /home/nadeluge/Documents/Cercle_4/cub3d/includes/texture/monster.xpm
+
+F 220,111,119
+C 225,111,0
+
+ 1111111111111111111111
+10000000000S000000000001
+ 1000000000000000000001
+  10000000000000000001
+   100000000000000001
+    1000000000000001
+     10000000000001
+      100000000001
+       1000000001
+        10000001
+         100001
+          1001
+           11
